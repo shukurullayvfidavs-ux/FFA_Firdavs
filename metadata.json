@@ -1,0 +1,6 @@
+{
+  "name": "Firdavs_Fudbol_Arena",
+  "description": "Real-time football analytics platform with AI match predictions, Poisson xG modeling, live match telemetry, team & player analysis, news, backtesting statistics, and football history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
